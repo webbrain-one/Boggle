@@ -1,3 +1,5 @@
+
+
 # Boggle
 
 Boggle is a word game where players try to find as many words as possible from a grid of letters. This project is implemented in C#.
@@ -48,7 +50,7 @@ dotnet run
 1. The game will display a grid of letters.
 2. Type the words you find in the grid and press Enter.
 3. The game will validate the words and update your score.
-4. Play until the time runs out or you decide to stop.
+4. Each turn has a time limit, and the game proceeds for the configured number of turns per player before ending.
 
 ## Acknowledgments
 
